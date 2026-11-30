@@ -20,7 +20,7 @@ customers, do new customers come back, and which products and channels work best
 | EDA report with charts | `src/eda_report.py` → `reports/EDA_REPORT.md` |
 | Power BI data export and report | `src/export_powerbi.py` → `powerbi/` |
 | Pipeline and tests | `run_pipeline.py`, `tests/test_pipeline.py` |
-| Docs | [ARCHITECTURE](docs/ARCHITECTURE.md), [DATA_DICTIONARY](docs/DATA_DICTIONARY.md), [POWERBI](docs/POWERBI.md) |
+| Docs | [POWERBI](docs/POWERBI.md) |
 
 ## Quick start
 **Parquet only (no database, about 2 minutes):**
@@ -95,7 +95,7 @@ ecommerce-analytics-powerbi/
 ├── powerbi/             # .pbip project, data/, theme/, screenshots/
 ├── reports/             # EDA_REPORT.md + figures/
 ├── data/, models/       # created by the pipeline (raw, marts, saved model)
-├── docs/                # ARCHITECTURE.md, DATA_DICTIONARY.md, POWERBI.md
+├── docs/                # POWERBI.md
 ├── run_pipeline.py      # runs every step in order
 └── docker-compose.yml   # optional PostgreSQL 16
 ```
@@ -106,7 +106,3 @@ ecommerce-analytics-powerbi/
 - The analysis describes the past; it does not predict churn. SQL logic has no tests. Project 2 adds both.
 
 ---
-**Series:** **2023 · E-commerce analytics (Power BI)** → [2024 · SaaS revenue & churn (dbt + Tableau)](../project2_saas_churn_analytics)
-→ [2025 · Supply-chain digital twin](../project3_supply_chain_twin) → [2026 · Real-time fraud intelligence](../project4_fraud_detection)
-
-*Synthetic data. Any resemblance to real retailers is coincidental.*
